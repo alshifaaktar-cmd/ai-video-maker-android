@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">AI ভিডিও মেকার</string>
+    <string name="asset_statements">[{"relation": ["delegate_permission/common.handle_all_urls"], "target": {"namespace": "web", "site": "https://ais-dev-t2m4l3y5gyxg3q4of4kxux-120323332473.asia-northeast1.run.app"}}]</string>
+</resources>

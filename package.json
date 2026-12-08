@@ -1,0 +1,11 @@
+{
+  "name": "ai-video-maker-android",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "twa:init": "npx @bubblewrap/cli init --manifest=./twa-manifest.json",
+    "twa:build": "npx @bubblewrap/cli build",
+    "cap:setup": "npm install @capacitor/core @capacitor/cli @capacitor/android && npx cap add android",
+    "cap:open": "npx cap open android"
+  }
+}

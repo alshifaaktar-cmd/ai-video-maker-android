@@ -1,0 +1,13 @@
+{
+  "appId": "com.aivideomaker.studio",
+  "appName": "AI ভিডিও মেকার",
+  "webDir": "dist",
+  "server": {
+    "url": "https://ais-dev-t2m4l3y5gyxg3q4of4kxux-120323332473.asia-northeast1.run.app",
+    "cleartext": false
+  },
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#0F1018"
+  }
+}

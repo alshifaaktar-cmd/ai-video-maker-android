@@ -1,0 +1,27 @@
+{
+  "packageId": "com.aivideomaker.studio",
+  "host": "ais-dev-t2m4l3y5gyxg3q4of4kxux-120323332473.asia-northeast1.run.app",
+  "name": "AI ভিডিও মেকার",
+  "launcherName": "ভিডিও মেকার",
+  "display": "standalone",
+  "themeColor": "#5b4bff",
+  "navigationColor": "#0F1018",
+  "navigationColorDark": "#0F1018",
+  "backgroundColor": "#0F1018",
+  "enableNotifications": false,
+  "startUrl": "/",
+  "iconUrl": "https://ais-dev-t2m4l3y5gyxg3q4of4kxux-120323332473.asia-northeast1.run.app/pwa-512x512.png",
+  "maskableIconUrl": "https://ais-dev-t2m4l3y5gyxg3q4of4kxux-120323332473.asia-northeast1.run.app/pwa-maskable-512x512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "android"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [],
+  "generatorApp": "ai-video-maker-studio",
+  "webManifestUrl": "https://ais-dev-t2m4l3y5gyxg3q4of4kxux-120323332473.asia-northeast1.run.app/manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "orientation": "portrait"
+}
